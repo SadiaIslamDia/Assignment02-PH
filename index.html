@@ -35,7 +35,7 @@
         /* Smooth scrolling */
         html { scroll-behavior: smooth; }
         
-        /* Mobile Menu Logic (No JavaScript) */
+        /* Mobile Menu Logic */
         #nav-drawer-toggle:checked ~ #nav-drawer {
             display: block;
         }
@@ -62,7 +62,82 @@
         }
     </style>
 </head>
-<body>
-    
-</body>
+<body class="bg-canvas text-white font-sans">
+
+    <nav class="fixed top-0 w-full z-50 bg-canvas/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <div class="text-2xl font-extrabold tracking-tight">
+                    TechWave
+                </div>
+
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#about" class="text-gray-300 hover:text-white text-sm font-semibold transition">About</a>
+                    <a href="#episodes" class="text-gray-300 hover:text-white text-sm font-semibold transition">Episodes</a>
+                    <a href="#host" class="text-gray-300 hover:text-white text-sm font-semibold transition">Host</a>
+                </div>
+
+                <div class="hidden lg:block">
+                    <a href="#" class="bg-brand-sweep text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg hover:opacity-90 transition">
+                        Subscribe
+                    </a>
+                </div>
+
+                <div class="lg:hidden">
+                    <label for="nav-drawer-toggle" class="cursor-pointer">
+                        <img src="assets/hamburger-menu.png" class="h-8 w-8 invert opacity-80" alt="Menu">
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <input type="checkbox" id="nav-drawer-toggle" class="hidden">
+        <div id="nav-drawer" class="hidden lg:hidden bg-surface border-b border-white/10 w-full absolute top-20 left-0">
+            <div class="flex flex-col p-4 text-center space-y-4">
+                <a href="#about" class="text-gray-300 hover:text-white font-medium">About</a>
+                <a href="#episodes" class="text-gray-300 hover:text-white font-medium">Episodes</a>
+                <a href="#host" class="text-gray-300 hover:text-white font-medium">Host</a>
+                <a href="#" class="bg-brand-sweep text-white py-3 rounded-full font-bold">Subscribe</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden text-center">
+        <div class="absolute inset-0 z-0 flex items-center justify-center opacity-60">
+            <img src="assets/hero-bg.png" class="w-full h-full object-cover md:object-contain" alt="bg">
+            <div class="absolute inset-0 bg-gradient-to-b from-canvas/20 via-canvas/80 to-canvas"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 flex flex-col items-center">
+            
+            <div class="relative mb-10 group">
+                <div class="absolute -inset-4 bg-halo-spectrum rounded-full blur-xl opacity-30"></div>
+                
+                <div class="relative w-48 h-48 md:w-56 md:h-56 rounded-full bg-halo-spectrum flex items-center justify-center shadow-2xl">
+                    <img src="assets/microphone.png" class="w-24 h-24 tint-bright drop-shadow-md" alt="Microphone">
+                </div>
+
+                <div class="absolute top-2 right-0 bg-[#22c55e] text-black text-xs font-bold px-3 py-1 rounded-full uppercase shadow-lg transform rotate-12 border-2 border-canvas">
+                    New
+                </div>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 tracking-tight">TechWave</h1>
+            <p class="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl">
+                Your daily dose of tech insights, productivity hacks, and personal growth
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 items-center justify-center">
+                <a href="#" class="flex items-center justify-center gap-2 bg-halo-spectrum text-white px-8 py-3.5 rounded-full font-bold shadow-lg shadow-pink-500/20 hover:opacity-90 transition transform hover:-translate-y-0.5">
+                    <img src="assets/spotify.png" class="w-5 h-5 tint-bright" alt="Spotify">
+                    Listen On Spotify
+                </a>
+                
+                <a href="#" class="flex items-center justify-center gap-2 bg-transparent border border-[#22c55e] text-[#22c55e] px-8 py-3.5 rounded-full font-bold hover:bg-[#22c55e]/10 transition transform hover:-translate-y-0.5">
+                    <img src="assets/message.png" class="w-5 h-5 tint-emerald" alt="Subscribe">
+                    Subscribe
+                </a>
+            </div>
+        </div>
+    </section>
 </html>
