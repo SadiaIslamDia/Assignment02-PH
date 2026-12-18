@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWave</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        canvas: '#0f0f12',         // Main background
+                        surface: '#18181c',        // Standard card
+                        violet: '#8b5cf6',         // Purple
+                        'presenter-box': '#25163a', // Host section purple
+                        'plum-wash': '#1e102f',    // Background for Features/Episodes
+                        'mint-badge': '#10b981',   // Green for Subscribe/New badge
+                    },
+                    backgroundImage: {
+                        'brand-sweep': 'linear-gradient(90deg, #8b5cf6 0%, #ec4899 100%)',
+                        'play-orb': 'linear-gradient(135deg, #ec4899 0%, #a855f7 100%)',
+                        'halo-spectrum': 'linear-gradient(135deg, #fbbf24 0%, #ec4899 50%, #8b5cf6 100%)', // Yellow-Pink-Purple for hero circle & button
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Mobile Menu Logic (No JavaScript) */
+        #nav-drawer-toggle:checked ~ #nav-drawer {
+            display: block;
+        }
+
+        /* Gradient Text Helper */
+        .brand-gradient-text {
+            background: linear-gradient(90deg, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Filters for Icon Colors */
+        .tint-emerald {
+            filter: invert(66%) sepia(59%) saturate(4644%) hue-rotate(105deg) brightness(97%) contrast(90%);
+        }
+        
+        .tint-magenta {
+            filter: invert(36%) sepia(68%) saturate(3085%) hue-rotate(297deg) brightness(96%) contrast(106%);
+        }
+
+        /* White icon filter */
+        .tint-bright {
+            filter: brightness(0) invert(1);
+        }
+    </style>
+</head>
+<body>
+    
+</body>
+</html>
